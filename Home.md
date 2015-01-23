@@ -1,21 +1,19 @@
 # Getting Started
 
-1) Get the latest version of the source
+1) Install java 7 on the system that will host this application (the system hosting your media files).
 
-2) Use Maven to run a **clean install** on the mediaBeaver project (the parent project)
+1.5) If you are updating media beaver, as opposed to installing it for the first time, remove the existing mediabeaver database.  go to your user directory, on linux this should be your home directory in windows it will be C:\Users\{user}\, and delete MediaBeaver.h2.db.
 
-3) place **\mediabeaver\MediaBeaver\MediaBeaverServer\target\mediaBeaverServer-0.0.1-SNAPSHOT.war** and **\mediabeaver\MediaBeaver\MediaBeaverServer\target\mediaBeaverCli-0.0.1-SNAPSHOT.jar** 
-on the target system. 
+2) Get the latest version of the source
 
-4) go to the command line
+3) Use Maven to run a **clean install** on the mediaBeaver project (the parent project)
 
-5) navigate to the directory containing **mediaBeaverCli-0.0.1-SNAPSHOT.jar**
-
-6) execute **java -jar mediaBeaverCli-0.0.1-SNAPSHOT.jar -initialise** to create the database and populate it with some default configuration.
+4) place **{path to source}\mediabeaver\MediaBeaver\MediaBeaverServer\target\mediaBeaverServer-0.0.1-SNAPSHOT.war** and **{path to source}\mediabeaver\MediaBeaver\MediaBeaverServer\target\mediaBeaverCli-0.0.1-SNAPSHOT.jar** 
+on the target system.
 
 7) navigate to the directory containing **mediaBeaverServer-0.0.1-SNAPSHOT.war**
 
-8) execute **java -jar mediaBeaverServer-0.0.1-SNAPSHOT.war** (this will start the web app)
+8) execute **java -jar mediaBeaverServer-0.0.1-SNAPSHOT.war -start** (this will start the web app)
 
 9) Goto **http://{ip address of your host}:8081/configuration**.  you should see the screen below.  
 
