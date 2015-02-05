@@ -21,6 +21,6 @@ on the target system.
 
 9) Modify the paths to suit. You are now ready to start Managing your media collection.  a list of common media managment tasks you may wish to perform are below.
 
-
+[Automagically move and organise media added to my download directory](https://github.com/Ib01/MediaBeaver/wiki/Automatically-move-and-organise-media-added-to-my-download-directory)
 
 
