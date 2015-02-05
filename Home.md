@@ -19,7 +19,7 @@ on the target system.
 
 ![mbInitialisePage.png](https://github.com/Ib01/MediaBeaver/blob/master/Images/mbInitialisePage.png)
 
-10) Modify your data to suit.
+10) Modify the paths to suit.
 
 If you followed step 6 above the app should already be populated with default data.  All you need to change to get started on a windows system are the **TV Root** and **Movie Root** paths (point these paths to wherever you keep your movies and TV shows). If you are using linux or Mac you will also need to change the path separators in the **Movie Path** and **Episode Path** fields. See below for details about these fields.
 
