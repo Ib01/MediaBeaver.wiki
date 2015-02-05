@@ -17,9 +17,7 @@ on the target system.
 
 9) Goto **http://{ip address of your host}:8081/configuration**.  you should see the screen below.  
 
-
-
-![MediaBeaverConfiguration.png](https://bitbucket.org/repo/5MgKjp/images/1103420040-MediaBeaverConfiguration.png)
+![mbInitialisePage.png](https://github.com/Ib01/MediaBeaver/blob/master/Images/mbInitialisePage.png)
 
 10) Modify your data to suit.
 
