@@ -7,6 +7,8 @@ Media Beaver is configured with default settings when you first use it.  you can
 **Episode Path Format**: This field determines how TV episodes are structured in your library when they are copied from your source directory. Instructions on how to set this field are here: Setting The Tv Episode Format Path.
 
 
+
+
 Movie Path Format
 Video Extensions
 Move action
