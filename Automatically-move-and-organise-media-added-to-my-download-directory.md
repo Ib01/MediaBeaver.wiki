@@ -9,3 +9,9 @@ By default Media Beaver renames, organises and structures your media files as fo
 Note: you can change this default structure to pretty much anything desire (more information to come soon).
 
 Follow the instructions below to automatically move and organise media files in your download directory:
+ 
+1) To move and organise all media content in your download directory execute the following command as and when desired: 
+
+**java -jar {path to the mediaBeaverCli tool}\mediaBeaverCli-0.0.1-SNAPSHOT.jar -move**
+
+You could execute this command from a CRON Job, the Windows Scheduler ... any tool you desire.yours.
