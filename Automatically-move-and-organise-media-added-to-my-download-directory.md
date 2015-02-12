@@ -14,4 +14,4 @@ Follow the instructions below to automatically move and organise media files in 
 
 **java -jar {path to the mediaBeaverCli tool}\mediaBeaverCli-0.0.1-SNAPSHOT.jar -move**
 
-You could execute this command from a CRON Job, the Windows Scheduler ... any tool you desire.yours.
+You could execute this command from a CRON Job, the Windows Scheduler ... any tool you desire. The choice is yours.
