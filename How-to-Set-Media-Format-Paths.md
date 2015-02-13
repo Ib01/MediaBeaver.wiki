@@ -8,5 +8,4 @@ Free text will be added to the path as is. Media variables are variables specifi
 
 An example of a media format string is shown below:
 
-{MovieName}.replaceAll("[/\?<>\\:\*\|\"\^]", " ").normalizeSpace()({ReleaseDate}.substring("0","4"))\
-{MovieName}.replaceAll("[/\?<>\\:\*\|\"\^]", " ").normalizeSpace()({ReleaseDate}.substring("0","4"))
+{MovieName}.normalizeSpace()({ReleaseDate})\{MovieName}.normalizeSpace()({ReleaseDate})
