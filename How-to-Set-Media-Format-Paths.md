@@ -4,8 +4,8 @@ The basic structure of a format path is as follows:
 
 **Free text {Media Variable}.Function()**
 
-Free text will be added to the path as is. Media variables are variables specific to the media type, so for a TV Show a media variable might be **Episode Number** or **Series Name** (see below for valid variables for different media types). A function transform the thing it is appended to. A function can be appended to another function or to a media variable. You can chain together as many functions to a media variable as you like. This whole pattern can be repeated as many times as you like. 
+A media variable is a place holder for some media data, a movie name or episode number for example. These place holders will be replaced by the data they reference when a media path is constructed. A function transform the thing it is appended to. A function can be appended to another function or to a media variable. You can chain together as many functions to a media variable as you like. free text will be added to a path as is. 
 
 An example of a media format string is shown below:
 
-{MovieName}.normalizeSpace()({ReleaseDate})\{MovieName}.normalizeSpace()({ReleaseDate})
+**{MovieName}.normalizeSpace()({ReleaseDate})\{MovieName}.normalizeSpace()({ReleaseDate})**
