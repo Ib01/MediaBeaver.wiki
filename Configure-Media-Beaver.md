@@ -10,6 +10,8 @@ The fields on this form area described below:
 
 **Episode Path Format**: This field determines how TV episodes are named and structured when they are moved to your library. You will need to know [How to set media format paths](https://github.com/Ib01/MediaBeaver/wiki/How-to-Set-Media-Format-Paths) in order to set this field correctly. 
 
+**Movie Root**: This is the directory in your media library that hosts your movies
+
 **Movie Path Format** This field determines how Movies are named and structured when they are moved to your library. You will need to know [How to set media format paths](https://github.com/Ib01/MediaBeaver/wiki/How-to-Set-Media-Format-Paths) in order to set this field correctly. 
 
 **Video Extensions** 
