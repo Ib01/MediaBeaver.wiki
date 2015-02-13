@@ -10,4 +10,8 @@ An example of a media format string that could be applied to movies is shown bel
 
 **{MovieName}.normalizeSpace()({ReleaseDate})\\{MovieName}.normalizeSpace()({ReleaseDate})**
 
-In the above example the resulting path will contain the movie name which will be 
+In the above example the resulting path for a movie will be the movie name which will be parsed by the function normalizeSpace (which removes excess whitepace), followed by a path seperator (this is free text), followed by this whole pattern over again. So if you were to construct a path for the 2003 version of iron man the resulting path would be:
+
+Iron Man(2003)\Iron Man(2003).mkv
+
+note that the extension of the file is added to the end of the path automatically and shoulw not be specified in the format path.
