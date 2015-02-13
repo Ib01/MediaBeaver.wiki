@@ -8,4 +8,4 @@ A media variable is a place holder for some media data, a movie name or episode 
 
 An example of a media format string is shown below:
 
-**{MovieName}.normalizeSpace()({ReleaseDate})\{MovieName}.normalizeSpace()({ReleaseDate})**
+**{MovieName}.normalizeSpace()({ReleaseDate})\\{MovieName}.normalizeSpace()({ReleaseDate})**
