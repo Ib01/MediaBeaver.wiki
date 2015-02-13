@@ -14,6 +14,6 @@ The fields on this form area described below:
 
 **Movie Path Format** This field determines how Movies are named and structured when they are moved to your library. You will need to know [How to set media format paths](https://github.com/Ib01/MediaBeaver/wiki/How-to-Set-Media-Format-Paths) in order to set this field correctly. 
 
-**Video Extensions** 
+**Video Extensions**: This is a comma separated list of extensions that video files area allowed to have. A file will only be processed as a TV Episode or a Movie if it has one of these extensions.
 
-Move action
+**Copy when moving**: if checked files will be copied instead of moved when moved or imported into your library.
