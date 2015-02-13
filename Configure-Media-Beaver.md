@@ -4,7 +4,7 @@ Media Beaver is configured with default settings when you first use it.  you can
 
 **Tv Root**: This is the directory in your media library that hosts your TV Shows
 
-**Episode Path Format**: This field determines how TV episodes are structured in your library when they are copied from your source directory. You will need to know [How to set media format paths](https://github.com/Ib01/MediaBeaver/wiki/How-to-Set-Media-Format-Paths) in order to set this field. 
+**Episode Path Format**: This field determines how TV episodes are named and structured when they are moved to your library. You will need to know [How to set media format paths](https://github.com/Ib01/MediaBeaver/wiki/How-to-Set-Media-Format-Paths) in order to set this field. 
 
 Movie Path Format
 Video Extensions
