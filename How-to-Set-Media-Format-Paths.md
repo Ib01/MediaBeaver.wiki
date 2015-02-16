@@ -6,6 +6,8 @@ The basic structure of a format path is as follows:
 
 A media variable is a place holder for some media data, a movie name or episode number for example. These place holders will be replaced by the data they reference when a media path is constructed (see below for a list of variables applicable to different media types). A variable must be surrounded with brackets and can have 0 or more functions appended to it. A function transforms the thing it is appended to. A function can be appended to another function or to a media variable using a period. You can chain together as many functions to a media variable as you like. See below for a list of available functions. free text will be added to a path as is. 
 
+Once again if the concept of variables and functions is new to you then you might want to consider aborting and leaving your format paths at their default settings. 
+
 An example of a media format string that could be applied to movies is shown below:
 
 **{MovieName}.normalizeSpace()({ReleaseDate})\\{MovieName}.normalizeSpace()({ReleaseDate})**
