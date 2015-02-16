@@ -32,7 +32,7 @@ The order in which functions transform a variable is from left to right. so in t
 
 Once again if the concept of variables and functions is completely new to you then you might want to consider leaving your format paths at their default settings. 
 
-See below for a list of available functions. 
+Available functions are shown below (this list is expected to grow with future releases):
 
 * **normalizeSpace()**. This functions reduces multiple consecutive white space characters to a single white space character
 * **leftPad("size", "padStr")**. Adds padding the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
@@ -45,26 +45,15 @@ See below for a list of available functions.
 * **substring("fromIndex","toIndex")**. captures a substring starting at fromIndex and ending at toIndex.
 * **trim()**. removes all whitespace from the start and end of the variable it is applied to.
 
+### Free Text
 
+Free text is simply any text that cannot be interpreted as either a variable or a function. Free text is added to the path constructed as is. 
 
+Remember that a variable must be surrounded by brackets and functions can only be appended to other functions and variables. so in **bla {MovieName} .toLowerCase() bla** the function toLowerCase will be interpreted as free text as it is not appended to the variable with a period (i.e their is whitespace between the variable and the period).
 
+### Example
 
-
-
-
-
-
-
-
-free text will be added to a path as is. 
-
-
-
-
-
-
-
-An example of a media format string that could be applied to movies is shown below:
+An full example of a media format string that could be applied to movies is shown below:
 
 **{MovieName}.normalizeSpace()({ReleaseDate})\\{MovieName}.normalizeSpace()({ReleaseDate})**
 
@@ -73,15 +62,6 @@ In the above example the resulting path for a movie will be the movie name which
 Iron Man(2003)\Iron Man(2003).mkv
 
 note that the extension of the file is added to the end of the path automatically and should not be specified in the format path.
-
-### TV Episode Variables
-
-
-### Movie Variables
-
-
-
-### Functions
 
 
 	       			
