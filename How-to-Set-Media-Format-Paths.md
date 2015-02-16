@@ -18,19 +18,18 @@ note that the extension of the file is added to the end of the path automaticall
 
 ### TV Episode Variables
 
-**SeriesName**: 
-**SeasonNumber**
-**EpisodeNumber**
-**EpisodeName**		               
+Below is a list of variables currently available for TV Episodes (this list is expected to grow with future releases):
+* SeriesName 
+* SeasonNumber
+* EpisodeNumber
+* EpisodeName
 
+### Movie Variables
 
-	       			'.normalizeSpace()',
-	       			'.leftPad("size", "padStr")',
-	       			'.rightPad("size", "padStr")',
-	       			'.capitalizeFully()',
-	       			'.replaceFirst("regex", "replacement")',
-	       			'.replaceAll("regex", "replacement")',
-	       			'.toUpperCase()',
-	       			'.toLowerCase()',
-	       			'.substring("fromIndex","toIndex")',
-	       			'.trim()'];
+Below is a list of variables currently available for movies (this list is expected to grow with future releases):
+
+* MovieName
+* ReleaseDate
+
+### Functions
+	       			
