@@ -32,4 +32,15 @@ Below is a list of variables currently available for movies (this list is expect
 * ReleaseDate
 
 ### Functions
+
+* normalizeSpace()
+* leftPad("size", "padStr"
+* rightPad("size", "padStr")
+* capitalizeFully()
+* replaceFirst("regex", "replacement")
+* replaceAll("regex", "replacement")
+* toUpperCase()
+* toLowerCase()
+* substring("fromIndex","toIndex")
+* trim()
 	       			
