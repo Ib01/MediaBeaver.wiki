@@ -39,7 +39,7 @@ Available functions are shown below. If you have done any scripting or developme
 * **rightPad("size", "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
 * **capitalizeFully()**. Converts all the whitespace separated words in a String into capitalized words, that is each word is made up of a titlecase character and then a series of lowercase characters.
 * **replaceFirst("regex", "replacement")**. Replaces the first instance of the regular expression with the replacement text.
-* **replaceAll("regex", "replacement")**. Replaces the all instances of the regular expression with the replacement text.
+* **replaceAll("regex", "replacement")**. Replaces all instances of the regular expression with the replacement text.
 * **toUpperCase()**. Converts all characters to upper case.
 * **toLowerCase()**. Converts all characters to lower case.
 * **substring("fromIndex","toIndex")**. captures a substring starting at fromIndex and ending at toIndex.
