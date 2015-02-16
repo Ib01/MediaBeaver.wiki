@@ -53,7 +53,7 @@ Remember that a variable must be surrounded by brackets and functions can only b
 
 ### Example
 
-An full example of a media format string that could be applied to movies is shown below:
+A full example of a media format string that could be applied to movies is shown below:
 
 **{MovieName}.normalizeSpace()({ReleaseDate})\\{MovieName}.normalizeSpace()({ReleaseDate})**
 
