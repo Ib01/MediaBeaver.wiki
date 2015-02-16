@@ -37,13 +37,13 @@ See below for a list of available functions.
 * **normalizeSpace()**. This functions reduces multiple consecutive white space characters to a single white space character
 * **leftPad("size", "padStr")**. Adds padding the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
 * **rightPad("size", "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
-* capitalizeFully()
-* replaceFirst("regex", "replacement")
-* replaceAll("regex", "replacement")
-* toUpperCase()
-* toLowerCase()
-* substring("fromIndex","toIndex")
-* trim()
+* **capitalizeFully()**. Converts all the whitespace separated words in a String into capitalized words, that is each word is made up of a titlecase character and then a series of lowercase characters.
+* **replaceFirst("regex", "replacement")**. Replaces the first instance of the regular expression with the replacement text.
+* **replaceAll("regex", "replacement")**. Replaces the all instances of the regular expression with the replacement text.
+* **toUpperCase()**. Converts all characters to upper case.
+* **toLowerCase()**. Converts all characters to lower case.
+* **substring("fromIndex","toIndex")**. captures a substring starting at fromIndex and ending at toIndex.
+* **trim()**. removes all whitespace from the start and end of the variable it is applied to.
 
 
 
