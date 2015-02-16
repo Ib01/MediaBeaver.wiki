@@ -49,7 +49,7 @@ Available functions are shown below. If you have done any scripting or developme
 
 Free text is simply any text that cannot be interpreted as either a variable or a function. Free text is added to the path constructed as is. 
 
-Remember that a variable must be surrounded by brackets and functions can only be appended to other functions and variables. so in **bla {MovieName} .toLowerCase() bla** the function toLowerCase will be interpreted as free text as it is not appended to the variable with a period (i.e their is whitespace between } and .).
+Remember that a variable must be surrounded by brackets and functions can only be appended to other functions and variables. so in **bla {MovieName} .toLowerCase() bla** the function toLowerCase will be interpreted as free text as it is not directly appended to the variable with a period (i.e their is whitespace between } and .).
 
 ### Example
 
