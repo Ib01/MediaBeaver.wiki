@@ -6,16 +6,18 @@ The basic structure of a format path is as follows:
 
 ### Media Variables
 
-A media variable is a place holder for some media data, a movie name or episode number for example. These place holders will be replaced by the data they reference when a media path is constructed. A variable must be surrounded with brackets and can have 0 or more functions appended to it. 
+A media variable is a place holder for some media data, a movie name or episode number for example. These place holders will be replaced by the data they reference when a media path is constructed. so when determining a path for the 2003 version of the movie Iron Man the following format path: **{MovieName}\bla** will be parsed to **Iron Man\bla**.
 
-A list of variables currently available for TV Episodes is shown below:
+A variable must be surrounded with brackets and can have 0 or more functions appended to it. A list variables currently available is shown below.
+
+TV Episodes:
 
 * SeriesName 
 * SeasonNumber
 * EpisodeNumber
 * EpisodeName
 
-See below for a list of variables currently available for movies:
+Movies:
 
 * MovieName
 * ReleaseDate
