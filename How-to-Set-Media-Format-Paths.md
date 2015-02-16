@@ -15,3 +15,22 @@ In the above example the resulting path for a movie will be the movie name which
 Iron Man(2003)\Iron Man(2003).mkv
 
 note that the extension of the file is added to the end of the path automatically and should not be specified in the format path.
+
+### TV Episode Variables
+
+**SeriesName**: 
+**SeasonNumber**
+**EpisodeNumber**
+**EpisodeName**		               
+
+
+	       			'.normalizeSpace()',
+	       			'.leftPad("size", "padStr")',
+	       			'.rightPad("size", "padStr")',
+	       			'.capitalizeFully()',
+	       			'.replaceFirst("regex", "replacement")',
+	       			'.replaceAll("regex", "replacement")',
+	       			'.toUpperCase()',
+	       			'.toLowerCase()',
+	       			'.substring("fromIndex","toIndex")',
+	       			'.trim()'];
