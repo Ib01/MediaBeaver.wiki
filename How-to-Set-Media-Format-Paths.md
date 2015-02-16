@@ -32,7 +32,7 @@ The order in which functions transform a variable is from left to right. so in t
 
 Once again if the concept of variables and functions is completely new to you then you might want to consider leaving your format paths at their default settings. 
 
-Available functions are shown below (this list is expected to grow with future releases):
+Available functions are shown below. If you have done any scripting or development before many of these functions will be familiar to you. This list is expected to grow with future releases:
 
 * **normalizeSpace()**. This function reduces consecutive white space characters to a single white space character
 * **leftPad("size", "padStr")**. Adds padding to the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
