@@ -26,11 +26,43 @@ This selection of variables will grow with future releases.
 
 ### Functions
 
-A function transforms the thing it is appended to. A function can be appended to another function or to a media variable using a period. You can chain together as many functions to a media variable as you like enabling you to transform the variables using multiple functions. the order in which functions transform a variable is from left to right. so in the following format path **{MovieName}.normalizeSpace().leftPad("2", "0")**, the MovieName variable will have extra white space removed first and then have have left padding applied (this of-course could be done in reverse order by reordering the functions)
+A function transforms the thing it is appended to. A function can be appended to another function or to a media variable using a period. You can chain together as many functions to a media variable as you like enabling you to transform variables using multiple functions. 
 
- See below for a list of available functions. free text will be added to a path as is. 
+The order in which functions transform a variable is from left to right. so in the following format path **{MovieName}.normalizeSpace().leftPad("2", "0")**, the MovieName variable will have extra white space removed first and will then have have left padding applied. This of-course could be done in reverse order by reordering the functions.
 
-Once again if the concept of variables and functions is new to you then you might want to consider aborting and leaving your format paths at their default settings. 
+Once again if the concept of variables and functions is completely new to you then you might want to consider leaving your format paths at their default settings. 
+
+See below for a list of available functions. 
+
+* **normalizeSpace()**. This functions reduces multiple consecutive white space characters to a single white space character
+* **leftPad("size", "padStr")**. Adds padding the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
+* **rightPad("size", "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
+* capitalizeFully()
+* replaceFirst("regex", "replacement")
+* replaceAll("regex", "replacement")
+* toUpperCase()
+* toLowerCase()
+* substring("fromIndex","toIndex")
+* trim()
+
+
+
+
+
+
+
+
+
+
+
+
+free text will be added to a path as is. 
+
+
+
+
+
+
 
 An example of a media format string that could be applied to movies is shown below:
 
@@ -51,14 +83,5 @@ note that the extension of the file is added to the end of the path automaticall
 
 ### Functions
 
-* normalizeSpace()
-* leftPad("size", "padStr")
-* rightPad("size", "padStr")
-* capitalizeFully()
-* replaceFirst("regex", "replacement")
-* replaceAll("regex", "replacement")
-* toUpperCase()
-* toLowerCase()
-* substring("fromIndex","toIndex")
-* trim()
+
 	       			
