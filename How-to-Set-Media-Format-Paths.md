@@ -35,7 +35,7 @@ Once again if the concept of variables and functions is completely new to you th
 Available functions are shown below (this list is expected to grow with future releases):
 
 * **normalizeSpace()**. This function reduces consecutive white space characters to a single white space character
-* **leftPad("size", "padStr")**. Adds padding the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
+* **leftPad("size", "padStr")**. Adds padding to the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
 * **rightPad("size", "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
 * **capitalizeFully()**. Converts all the whitespace separated words in a String into capitalized words, that is each word is made up of a titlecase character and then a series of lowercase characters.
 * **replaceFirst("regex", "replacement")**. Replaces the first instance of the regular expression with the replacement text.
