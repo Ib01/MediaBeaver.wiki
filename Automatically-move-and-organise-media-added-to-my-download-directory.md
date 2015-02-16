@@ -1,4 +1,4 @@
-Media Beaver enables you to move media files that are added to your download directory to a relevant media directory, to either your nominated Movie directory or TV Episode directory. Additionally Media Beaver will rename and structure your files appropriately.
+The mediaBeaverCli jar enables you to move all media files found in your download directory to your media library. mediaBeaverCli will additionally rename and structure your files appropriately.
 
 By default Media Beaver renames, organises and structures your media files as follows:
 
