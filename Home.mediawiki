@@ -1,6 +1,6 @@
 # Getting Started
 
-1. asdf
+## asdf
 
 1) If it is not already installed, install java 7 on the system that will host this application.
 
