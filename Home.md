@@ -1,5 +1,7 @@
 # Getting Started
 
+1. asdf
+
 1) If it is not already installed, install java 7 on the system that will host this application.
 
 2) If you are updating media beaver, as opposed to installing it for the first time, remove the existing mediabeaver database.  Go to your user directory and delete **MediaBeaver.h2.db** and **MediaBeaver.lock.db**. Under linux this directory should be your home directory in windows it will be C:\Users\{user}\.
