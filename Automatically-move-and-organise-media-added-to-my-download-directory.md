@@ -10,7 +10,7 @@ Note: you can change this default structure to pretty much anything you desire b
 
 Follow the instructions below to automatically move and organise media files in your download directory:
  
-1) Ensure that you have [installed and configured Media Beaver](https://github.com/Ib01/MediaBeaver/wiki)
+1) Ensure that you have [installed and configured Media Beaver](https://github.com/Ib01/MediaBeaver/wiki) on the target system.
 
 2) Execute the following command from your choice of scheduler such as the Windows Scheduler, under Windows, or from CRON if you are using a Linux OS:
 
