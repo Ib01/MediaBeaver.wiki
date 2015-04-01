@@ -4,7 +4,7 @@ Media Beaver is configured with default settings when you first use it.  you can
 
 The fields on this form area described below:
 
-**Source Directory**: this is the directory that you regularly copy media from (your download directory for example).
+**Download Directory**: this is the directory that you regularly copy media from (your download directory for example).
 
 **Tv Root**: This is the directory in your media library that hosts your TV Shows
 
