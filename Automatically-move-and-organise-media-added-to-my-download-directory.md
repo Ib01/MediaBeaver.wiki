@@ -17,3 +17,5 @@ Follow the instructions below to automatically move and organise media files in 
 2) Execute the following command from your choice of scheduler such as the Windows Scheduler, under Windows, or from CRON if you are using a Linux OS:
 
 **java -jar {path to the mediaBeaverCli tool}\mediaBeaverCli-0.0.1-SNAPSHOT.jar -move**
+
+Tip for non-windows users: the user you execute the above command as must have access to the Media Beaver database, generally located under the user's home directory who had initially configured Media Beaver.
