@@ -28,21 +28,20 @@ This selection of variables will grow with future releases.
 
 A function transforms the thing it is appended to. A function can be appended to another function or to a media variable using a period. You can chain together as many functions to a media variable as you like enabling you to transform variables using multiple functions. 
 
-The order in which functions transform a variable is from left to right. so in the following format path **{MovieName}.normalizeSpace().leftPad("2", "0")**, the MovieName variable will have extra white space removed first and will then have have left padding applied. This of-course could be done in reverse order by reordering the functions.
+The order in which functions transform a variable is from left to right. so in the following format path **{MovieName}.NormalizeSpace().LeftPad(2, "0")**, the MovieName variable will have extra white space removed first and will then have have left padding applied. This of-course could be done in reverse order by reordering the functions. Note that strings must be surrounded by quotes.
 
 Once again if the concept of variables and functions is completely new to you then you might want to consider leaving your format paths at their default settings. 
 
 Available functions are shown below. If you have done any scripting or development before many of these functions will be familiar to you. This list is expected to grow with future releases:
 
-* **normalizeSpace()**. This function reduces consecutive white space characters to a single white space character
-* **leftPad("size", "padStr")**. Adds padding to the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
-* **rightPad("size", "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
-* **capitalizeFully()**. Converts all the whitespace separated words in a String into capitalized words, that is each word is made up of a titlecase character and then a series of lowercase characters.
-* **replaceFirst("regex", "replacement")**. Replaces the first instance of the regular expression with the replacement text.
-* **replaceAll("regex", "replacement")**. Replaces all instances of the regular expression with the replacement text.
-* **toUpperCase()**. Converts all characters to upper case.
-* **toLowerCase()**. Converts all characters to lower case.
-* **substring("fromIndex","toIndex")**. captures a substring starting at fromIndex and ending at toIndex.
+* **NormalizeSpace()**. This function reduces consecutive white space characters to a single white space character
+* **LeftPad(size, "padStr")**. Adds padding to the left side of a variable. The size parameter determines the number of characters to use in the padding; padStr is the padding character to use.  
+* **RightPad(size, "padStr")**. This function does the same as leftPad but applies padding to the right hand side of a variable
+* **Capitalise()**. Converts all the white space separated words in a String into capitalised words, that is each word is made up of a title case character and then a series of lowercase characters.
+* **Replace("regex", "replacement")**. Replaces the first instance of the regular expression with the replacement text.
+* **ToUpper()**. Converts all characters to upper case.
+* **ToLower()**. Converts all characters to lower case.
+* **Substring(fromIndex, length)**. captures a substring starting at fromIndex and ending at fromIndex + length. Length is optional. if not supplied this funciton will take from the index to the end of the string
 * **trim()**. removes all whitespace from the start and end of the variable it is applied to.
 
 ### Free Text
