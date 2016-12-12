@@ -42,7 +42,7 @@ Available functions are shown below. If you have done any scripting or developme
 * **ToUpper()**. Converts all characters to upper case.
 * **ToLower()**. Converts all characters to lower case.
 * **Substring(fromIndex, length)**. captures a substring starting at fromIndex and ending at fromIndex + length. Length is optional. if not supplied this funciton will take from the index to the end of the string
-* **trim()**. removes all whitespace from the start and end of the variable it is applied to.
+* **Trim()**. removes all whitespace from the start and end of the variable it is applied to. This function is now redundant as all data is trimmed by default.
 
 ### Free Text
 
